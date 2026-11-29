@@ -28,6 +28,7 @@ learning resources and problem-solving platforms.
 | ------- |
 | [0007-reverse-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1013-fibonacci-number) |
@@ -36,6 +37,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0485-max-consecutive-ones) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1878-check-if-array-is-sorted-and-rotated) |
@@ -86,6 +88,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0344-reverse-string) |
 ## String
 |  |
