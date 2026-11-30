@@ -39,6 +39,7 @@ learning resources and problem-solving platforms.
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0485-max-consecutive-ones) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
@@ -89,6 +90,7 @@ learning resources and problem-solving platforms.
 | ------- |
 | [0125-valid-palindrome](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0344-reverse-string) |
 ## String
 |  |
