@@ -30,6 +30,7 @@ learning resources and problem-solving platforms.
 | [0009-palindrome-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1013-fibonacci-number) |
 | [2032-largest-odd-number-in-string](https://github.com/Aryan-Creates/dsa-cpp/tree/master/2032-largest-odd-number-in-string) |
@@ -40,6 +41,7 @@ learning resources and problem-solving platforms.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0485-max-consecutive-ones) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1878-check-if-array-is-sorted-and-rotated) |
@@ -67,6 +69,7 @@ learning resources and problem-solving platforms.
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -81,6 +84,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -113,6 +117,7 @@ learning resources and problem-solving platforms.
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 ## String Matching
 |  |
 | ------- |
@@ -129,4 +134,8 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1013-fibonacci-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
