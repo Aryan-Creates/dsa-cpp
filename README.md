@@ -39,6 +39,7 @@ learning resources and problem-solving platforms.
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
@@ -83,6 +84,7 @@ learning resources and problem-solving platforms.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
@@ -115,6 +117,7 @@ learning resources and problem-solving platforms.
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
@@ -138,4 +141,16 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
+## BoyerâMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
