@@ -45,6 +45,7 @@ learning resources and problem-solving platforms.
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0485-max-consecutive-ones) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
 ## Enumeration
@@ -71,6 +72,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -149,7 +151,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
-## BoyerâMoore Majority Vote Algorithm
+## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
