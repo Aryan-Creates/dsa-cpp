@@ -48,6 +48,7 @@ learning resources and problem-solving platforms.
 | [0540-single-element-in-a-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1966-frequency-of-the-most-frequent-element) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Aryan-Creates/dsa-cpp/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Enumeration
 |  |
 | ------- |
@@ -102,6 +103,7 @@ learning resources and problem-solving platforms.
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0344-reverse-string) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Aryan-Creates/dsa-cpp/tree/master/2271-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -151,8 +153,12 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
-## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
+## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Aryan-Creates/dsa-cpp/tree/master/2271-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
