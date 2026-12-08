@@ -37,6 +37,7 @@ learning resources and problem-solving platforms.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0054-spiral-matrix) |
@@ -122,6 +123,7 @@ learning resources and problem-solving platforms.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
@@ -154,7 +156,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
