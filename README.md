@@ -41,6 +41,7 @@ learning resources and problem-solving platforms.
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0204-count-primes) |
@@ -89,6 +90,7 @@ learning resources and problem-solving platforms.
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0268-missing-number) |
@@ -101,6 +103,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0283-move-zeroes) |
@@ -156,7 +159,7 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0169-majority-element) |
@@ -169,4 +172,12 @@ learning resources and problem-solving platforms.
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0054-spiral-matrix) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
