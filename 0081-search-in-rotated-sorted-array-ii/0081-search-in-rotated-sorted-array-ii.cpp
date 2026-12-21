@@ -1,11 +1,11 @@
 class Solution {
 public:
     bool search(vector<int>& nums, int target) {
-        int end = nums.size() - 1;
-        while(end >= 0){
+        int end = 0;
+        while(end <= nums.size() - 1){
             if(nums[end] == target)
             return true;
-            end--;
+            end++;
         }
         return false;
     }
