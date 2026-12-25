@@ -31,4 +31,16 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0069-sqrtx) |
+## String
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
