@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0069-sqrtx) |
 ## Newton's Method
 |  |
@@ -34,6 +35,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0013-roman-to-integer) |
 | [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
@@ -46,4 +48,8 @@
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
