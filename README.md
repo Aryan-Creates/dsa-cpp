@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0035-search-insert-position) |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 | [1078-remove-outermost-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1078-remove-outermost-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Aryan-Creates/dsa-cpp/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
@@ -52,4 +54,8 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0013-roman-to-integer) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
