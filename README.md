@@ -8,6 +8,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0162-find-peak-element) |
@@ -58,4 +59,20 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aryan-Creates/dsa-cpp/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
